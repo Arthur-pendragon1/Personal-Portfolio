@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Rifqi Andrian | Portofolio</title>
+    <meta
+      name="description"
+      content="Portofolio modern Muhammad Rifqi Andrian sebagai Python AI Developer dan Cybersecurity Enthusiast."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cyan: '#38bdf8',
+              emerald: '#10b981',
+              midnight: '#020617',
+              panel: '#0f172a',
+            },
+            boxShadow: {
+              neon: '0 0 0 1px rgba(56, 189, 248, 0.12), 0 0 30px rgba(56, 189, 248, 0.18)',
+              emerald: '0 0 0 1px rgba(16, 185, 129, 0.16), 0 0 26px rgba(16, 185, 129, 0.16)',
+            },
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="min-h-screen text-slate-100 antialiased">
+    <div class="relative isolate overflow-hidden">
+      <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur-xl">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+          <a href="#home" class="flex items-center gap-3 text-lg font-semibold tracking-wide text-white">
+            <img src="logo1.png" alt="Logo Muhammad Rifqi" class="h-10 w-auto rounded-lg object-contain" />
+            <span class="text-slate-100">Muhammad Rifqi</span>
+          </a>
+
+          <div class="hidden items-center gap-8 text-sm text-slate-300 md:flex">
+            <a class="transition hover:text-cyan-300" href="#about">About</a>
+            <a class="transition hover:text-cyan-300" href="#projects">Projects</a>
+            <a class="transition hover:text-cyan-300" href="#certificates">Certificates</a>
+            <a class="transition hover:text-cyan-300" href="#contact">Contact</a>
+          </div>
+
+          <button id="menu-btn" class="rounded-full border border-white/10 bg-white/5 p-2 text-slate-100 md:hidden" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </nav>
+
+        <div id="mobile-menu" class="hidden border-t border-white/10 bg-slate-950/95 px-4 py-4 md:hidden">
+          <div class="flex flex-col gap-3 text-sm text-slate-300">
+            <a class="rounded-xl border border-white/10 bg-white/5 px-3 py-2 transition hover:border-cyan-400/40 hover:text-cyan-300" href="#about">About</a>
+            <a class="rounded-xl border border-white/10 bg-white/5 px-3 py-2 transition hover:border-cyan-400/40 hover:text-cyan-300" href="#projects">Projects</a>
+            <a class="rounded-xl border border-white/10 bg-white/5 px-3 py-2 transition hover:border-cyan-400/40 hover:text-cyan-300" href="#certificates">Certificates</a>
+            <a class="rounded-xl border border-white/10 bg-white/5 px-3 py-2 transition hover:border-cyan-400/40 hover:text-cyan-300" href="#contact">Contact</a>
+          </div>
+        </div>
+      </header>
+
+      <main id="home">
+        <section class="grid-overlay px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+          <div class="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+            <div class="space-y-6">
+              <div class="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm font-medium text-cyan-300">
+                <span class="h-2.5 w-2.5 animate-pulse rounded-full bg-cyan-300"></span>
+                Available for ambitious AI & cybersecurity builds
+              </div>
+
+              <div class="space-y-4">
+                <h1 class="text-4xl font-black leading-tight text-white sm:text-5xl lg:text-7xl">
+                  Muhammad Rifqi Andrian
+                </h1>
+                <p class="text-xl font-semibold text-cyan-300 sm:text-2xl">Python AI Developer & Cybersecurity Enthusiast</p>
+                <p class="max-w-2xl text-lg leading-8 text-slate-300">
+                  “Building Autonomous Local AI Systems & Securing Cyber Ecosystems”
+                </p>
+              </div>
+
+              <div class="flex flex-wrap gap-4">
+                <a href="#projects" class="cta-btn rounded-full border border-cyan-400/40 bg-cyan-400/10 px-6 py-3 font-semibold text-cyan-300 transition hover:bg-cyan-400/15">
+                  View Projects
+                </a>
+                <a href="#certificates" class="cta-btn rounded-full border border-emerald-400/40 bg-emerald-400/10 px-6 py-3 font-semibold text-emerald-300 transition hover:bg-emerald-400/15">
+                  Certificates
+                </a>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-2 text-sm text-slate-400">
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2">Python</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2">Cybersecurity</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2">Open Source</span>
+              </div>
+            </div>
+
+            <div class="glass rounded-[2rem] p-6 sm:p-8">
+              <div class="flex items-center justify-between text-sm text-slate-300">
+                <span class="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-cyan-300">Live system pulse</span>
+                <span class="text-emerald-300">● Online</span>
+              </div>
+
+              <div class="mt-6 rounded-2xl border border-white/10 bg-slate-950/70 p-5">
+                <p class="text-xs uppercase tracking-[0.35em] text-slate-500">Running insight</p>
+                <p id="typing-output" class="mt-3 min-h-[3rem] text-xl font-semibold text-slate-100"></p>
+              </div>
+
+              <div class="mt-6 grid gap-4 sm:grid-cols-3">
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <p class="text-2xl font-bold text-cyan-300">6+</p>
+                  <p class="mt-1 text-sm text-slate-400">AI experiments</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <p class="text-2xl font-bold text-emerald-300">100%</p>
+                  <p class="mt-1 text-sm text-slate-400">Local-first focus</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <p class="text-2xl font-bold text-white">24/7</p>
+                  <p class="mt-1 text-sm text-slate-400">Security mindset</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="px-4 py-20 sm:px-6 lg:px-8">
+          <div class="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.85fr_1.15fr]">
+            <div class="glass rounded-[2rem] p-8">
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">About Me</p>
+              <h2 class="mt-4 text-3xl font-bold text-white">Crafting intelligent systems with precision and purpose</h2>
+              <p class="mt-5 text-lg leading-8 text-slate-300">
+                Saya menggabungkan kecintaan pada Python, AI lokal, dan keamanan siber untuk membangun sistem yang tidak hanya cerdas, tetapi juga aman, otomatis, dan berorientasi pada kebutuhan pengguna.
+              </p>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              <div class="glass rounded-[1.5rem] p-5">
+                <p class="text-lg font-semibold text-white">Python</p>
+                <p class="mt-2 text-sm text-slate-400">Backend logic, automation, AI workflows</p>
+              </div>
+              <div class="glass rounded-[1.5rem] p-5">
+                <p class="text-lg font-semibold text-white">Cybersecurity</p>
+                <p class="mt-2 text-sm text-slate-400">Threat awareness, defense mindset, secure design</p>
+              </div>
+              <div class="glass rounded-[1.5rem] p-5">
+                <p class="text-lg font-semibold text-white">Penetration Testing</p>
+                <p class="mt-2 text-sm text-slate-400">Ethical testing and security evaluation</p>
+              </div>
+              <div class="glass rounded-[1.5rem] p-5">
+                <p class="text-lg font-semibold text-white">OpenCV</p>
+                <p class="mt-2 text-sm text-slate-400">Computer vision integrations</p>
+              </div>
+              <div class="glass rounded-[1.5rem] p-5">
+                <p class="text-lg font-semibold text-white">ChromaDB</p>
+                <p class="mt-2 text-sm text-slate-400">Long-term memory and vector retrieval</p>
+              </div>
+              <div class="glass rounded-[1.5rem] p-5">
+                <p class="text-lg font-semibold text-white">Linux</p>
+                <p class="mt-2 text-sm text-slate-400">System administration and deployment</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="px-4 py-20 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-7xl">
+            <div class="max-w-3xl">
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">Projects</p>
+              <h2 class="mt-4 text-3xl font-bold text-white sm:text-4xl">Main builds with a futuristic edge</h2>
+              <p class="mt-4 text-lg text-slate-300">
+                Dua proyek utama yang menampilkan perpaduan AI lokal, interaktivitas, dan pendekatan keamanan yang matang.
+              </p>
+            </div>
+
+            <div class="mt-12 grid gap-8 lg:grid-cols-2">
+              <article class="glow-card glass rounded-[2rem] p-8 transition duration-300">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-sm text-cyan-300">Autonomous Local AI Assistant</span>
+                  <span class="text-sm text-slate-400">Minerva Core v1.0</span>
+                </div>
+                <h3 class="mt-6 text-2xl font-semibold text-white">Minerva Core v1.0</h3>
+                <p class="mt-4 text-slate-300">
+                  Asisten AI lokal otonom berbasis Python yang bekerja mandiri di lingkungan pengguna tanpa ketergantungan cloud.
+                </p>
+
+                <div class="mt-6 rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+                  <p class="text-sm font-semibold uppercase tracking-[0.25em] text-emerald-300">Fitur utama</p>
+                  <ul class="mt-3 space-y-2 text-sm text-slate-300">
+                    <li>• Memori Jangka Panjang (ChromaDB Vector DB)</li>
+                    <li>• Verifikasi Wajah (OpenCV)</li>
+                    <li>• Riset Lintas-Web & Ekstraksi Transkrip YouTube</li>
+                    <li>• Real-time Latency Tracking</li>
+                  </ul>
+                </div>
+
+                <div class="mt-6 flex flex-wrap gap-2">
+                  <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200">Python</span>
+                  <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200">ChromaDB</span>
+                  <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200">OpenCV</span>
+                  <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200">Vector Embeddings</span>
+                  <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200">NLP</span>
+                </div>
+              </article>
+
+              <article class="glow-card glass rounded-[2rem] p-8 transition duration-300">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-sm text-emerald-300">Voice Assistant with Animated Avatar</span>
+                  <span class="text-sm text-slate-400">MITA AI</span>
+                </div>
+                <h3 class="mt-6 text-2xl font-semibold text-white">MITA AI</h3>
+                <p class="mt-4 text-slate-300">
+                  Aplikasi desktop asisten suara interaktif yang dilengkapi avatar animasi visual di layar.
+                </p>
+
+                <div class="mt-6 rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+                  <p class="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-300">Fitur utama</p>
+                  <ul class="mt-3 space-y-2 text-sm text-slate-300">
+                    <li>• Voice Recognition</li>
+                    <li>• Speech Synthesis (TTS)</li>
+                    <li>• Interactive Character UI</li>
+                    <li>• Desktop Automation</li>
+                  </ul>
+                </div>
+
+                <div class="mt-6 flex flex-wrap gap-2">
+                  <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200">Python</span>
+                  <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200">Speech Recognition</span>
+                  <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200">Text-To-Speech</span>
+                  <span class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200">GUI/Animation</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="certificates" class="px-4 py-20 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-7xl">
+            <div class="max-w-3xl">
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-emerald-300">Certificates</p>
+              <h2 class="mt-4 text-3xl font-bold text-white sm:text-4xl">Verified milestones and training records</h2>
+            </div>
+
+            <div class="mt-12 grid gap-8 lg:grid-cols-2">
+              <article class="glass rounded-[2rem] p-6">
+                <img src="sertifikat2.jpeg" alt="Sertifikat Keamanan Ruang Siber Jawa Timur" class="h-56 w-full rounded-2xl object-cover" />
+                <div class="mt-6">
+                  <h3 class="text-xl font-semibold text-white">Keamanan Ruang Siber Jawa Timur</h3>
+                  <p class="mt-2 text-sm text-slate-400">Penerbit: JATIMPROV-CSIRT (Diskominfo Provinsi Jawa Timur)</p>
+                  <p class="mt-2 text-sm text-slate-400">No. Sertifikat: 409/DISKOMINFO-5.2/VI/2026</p>
+                  <p class="mt-4 text-slate-300">Partisipasi dalam menjaga keamanan ruang siber di Provinsi Jawa Timur.</p>
+                </div>
+                <button data-modal-image="sertivikat1.jpeg" class="mt-6 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm font-medium text-cyan-300 transition hover:bg-cyan-400/15">
+                  Preview Certificate
+                </button>
+              </article>
+
+              <article class="glass rounded-[2rem] p-6">
+                <img src="sertivikat1.jpeg" alt="Sertifikat CHPT Hacker Room" class="h-56 w-full rounded-2xl object-cover" />
+                <div class="mt-6">
+                  <h3 class="text-xl font-semibold text-white">Certified Hacking & Penetration Testing Bootcamp (CHPT)</h3>
+                  <p class="mt-2 text-sm text-slate-400">Penerbit: Hacker Room Indonesia (Batch 15)</p>
+                  <p class="mt-2 text-sm text-slate-400">ID Sertifikat: CHPT-B15-01-2026 | Nilai: A (Excellent)</p>
+                  <p class="mt-4 text-slate-300">Selesai pada 11 Juli 2026. Pelatihan intensif 1 bulan fokus pada etika peretasan & pengujian penetrasi.</p>
+                </div>
+                <button data-modal-image="sertifikat2.jpeg" class="mt-6 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-2 text-sm font-medium text-emerald-300 transition hover:bg-emerald-400/15">
+                  Preview Certificate
+                </button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="px-4 py-20 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-7xl">
+            <div class="glass rounded-[2rem] p-8 text-center sm:p-10">
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">Contact</p>
+              <h2 class="mt-4 text-3xl font-bold text-white sm:text-4xl">Let’s build something resilient and intelligent</h2>
+              <p class="mx-auto mt-4 max-w-2xl text-lg text-slate-300">
+                Terbuka untuk kolaborasi, proyek AI, pengembangan sistem, dan diskusi keamanan siber.
+              </p>
+              <div class="mt-8 flex flex-wrap justify-center">
+                <a href="https://github.com/Arthur-pendragon1" target="_blank" rel="noreferrer" class="cta-btn rounded-full border border-white/10 bg-white/5 px-6 py-3 font-semibold text-slate-100 transition hover:border-cyan-400/40 hover:text-cyan-300">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="border-t border-white/10 px-4 py-8 text-center text-sm text-slate-400 sm:px-6 lg:px-8">
+        <div class="mx-auto flex max-w-7xl flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <p>© 2026 Muhammad Rifqi Andrian. All rights reserved.</p>
+          <div class="flex justify-center gap-4">
+            <a href="https://github.com/Arthur-pendragon1" target="_blank" rel="noreferrer" class="transition hover:text-cyan-300">GitHub</a>
+            <a href="https://www.linkedin.com/in/rifqi-andrian-529292376/" target="_blank" rel="noreferrer" class="transition hover:text-cyan-300">LinkedIn</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div id="modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-slate-950/90 px-4">
+      <div class="relative w-full max-w-5xl rounded-[2rem] border border-cyan-400/30 bg-slate-900/95 p-3 shadow-2xl shadow-cyan-500/20">
+        <button id="modal-close" class="absolute right-4 top-4 rounded-full border border-white/10 bg-slate-950/70 px-3 py-2 text-sm text-white" aria-label="Close preview">
+          ✕
+        </button>
+        <img id="modal-image" src="" alt="Certificate preview" class="max-h-[80vh] w-full rounded-[1.5rem] object-contain" />
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
